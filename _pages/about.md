@@ -8,9 +8,9 @@ redirect_from:
 ---
 
 # Biography
-My name is Fanyue Wei. I am a first-year Ph.D student at the National University of Singapore(NUS), under the supervision of [Prof. Angela Yao](https://www.comp.nus.edu.sg/~ayao/). Previously, I obtained my M.E degree from the University of Electronic Science and Technology of China, under the supervision of [Prof. Wen Li](https://wenli-vision.github.io/) and [Prof. Lixin Duan](https://scholar.google.com/citations?user=inRIcS0AAAAJ&hl=en).
+My name is Fanyue Wei. I am a second-year Ph.D student at the National University of Singapore(NUS), under the supervision of [Prof. Angela Yao](https://www.comp.nus.edu.sg/~ayao/). Previously, I obtained my M.E degree from the University of Electronic Science and Technology of China, under the supervision of [Prof. Wen Li](https://wenli-vision.github.io/) and [Prof. Lixin Duan](https://scholar.google.com/citations?user=inRIcS0AAAAJ&hl=en).
 
-My research focuses on multimodal learning, including Video Understanding, Text-to-Image Generation, and *etc*. I hope to pursue real-world^2 model, which means real-world world model or real-world to model.
+My previsous research focuses on multimodal learning, including Video Understanding, Text-to-Image Generation, and *etc*. Currently, I hope to pursue real-world^2 model, which means real-world world model or real-world to model, including unified video understanding and generation models, latent reasoning model and *etc*.
 
 If you are interested in my research, feel free to contact me at: wfanyue@gmail.com or wfanyue@u.nus.edu.
 
@@ -21,7 +21,7 @@ If you are interested in my research, feel free to contact me at: wfanyue@gmail.
 [The Devil is in Attention Sharing: Improving Complex Non-rigid Image Editing Faithfulness via Attention Synergy
 ](https://arxiv.org/abs/2512.14423)      
 Zhuo Chen<sup>\*</sup>, **Fanyue Wei<sup>\*</sup>**, Runze Xu, Jingjing Li, Lixin Duan, Angela Yao, Wen Li     
-ArXiv &emsp; [Project Page](https://synps26.github.io/)
+**CVPR**, 2026 &emsp; [Project Page](https://synps26.github.io/)
 
 [The Devil is in the Spurious Correlation: Boosting Moment Retrieval via Temporal Dynamic Learning
 ](https://arxiv.org/abs/2501.07305)           
@@ -45,7 +45,7 @@ Xinyang Zhou<sup>\*</sup>, **Fanyue Wei<sup>\*</sup>**, Lixin Duan, Angela Yao, 
 
 # Services
 **Conference Reviewer** <br>
-- CVPR, ICCV, ICLR, NeurIPS.
+- CVPR, ECCV, ICCV, ICLR, NeurIPS, BMVC.
 
 **Teaching Assistant** <br>
 - Autumn 2022, Introduction to Artificial Intelligence, UESTC.
