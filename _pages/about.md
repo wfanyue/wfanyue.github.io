@@ -21,7 +21,7 @@ If you are interested in my research, feel free to contact me at: wfanyue@gmail.
 [The Devil is in Attention Sharing: Improving Complex Non-rigid Image Editing Faithfulness via Attention Synergy
 ](https://arxiv.org/abs/2512.14423)      
 Zhuo Chen<sup>\*</sup>, **Fanyue Wei<sup>\*</sup>**, Runze Xu, Jingjing Li, Lixin Duan, Angela Yao, Wen Li     
-**CVPR**, 2026 &emsp; [Project Page](https://synps26.github.io/)
+*CVPR*, 2026 &emsp; [Project Page](https://synps26.github.io/)
 
 [The Devil is in the Spurious Correlation: Boosting Moment Retrieval via Temporal Dynamic Learning
 ](https://arxiv.org/abs/2501.07305)           
@@ -30,7 +30,7 @@ Xinyang Zhou<sup>\*</sup>, **Fanyue Wei<sup>\*</sup>**, Lixin Duan, Angela Yao, 
 
 [Powerful and Flexible: Personalized Text-to-Image Generation via Reinforcement Learning](https://arxiv.org/abs/2407.06642v2)  
 **Fanyue Wei**, Wei Zeng, Zhenyang Li, Dawei Yin, Lixin Duan, Wen Li   
-*ECCV*, 2024
+*ECCV*, 2024 &emsp; Invited at Instance-Level Recognition Workshop at ECCV'24
 
 [Learning Pixel-Level Distinctions for Video Highlight Detection](https://openaccess.thecvf.com/content/CVPR2022/papers/Wei_Learning_Pixel-Level_Distinctions_for_Video_Highlight_Detection_CVPR_2022_paper.pdf)  
 **Fanyue Wei**, Biao Wang, Tiezheng Ge, Yuning Jiang, Wen Li, Lixin Duan   
