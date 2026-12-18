@@ -18,6 +18,10 @@ If you are interested in my research, feel free to contact me at: wfanyue@gmail.
 
 **My papers can also be found on [Google Scholar](https://scholar.google.com/citations?user=D3yhzwYAAAAJ) profile.**
 
+[TGuide: Faster Autoregressive Video Diffusion via Historical Trajectory Guidance]([https://arxiv.org/abs/2512.14423](https://arxiv.org/abs/2610.14657))      
+Zhuo Chen, Zou Bin, **Fanyue Wei<sup>\*</sup> (Project Lead)**, Lixin Duan, Angela Yao, Wen Li     
+*ICLR*, 2027 &emsp; [Project Page](https://zhuochen02.github.io/tguide/)
+
 [The Devil is in Attention Sharing: Improving Complex Non-rigid Image Editing Faithfulness via Attention Synergy
 ](https://arxiv.org/abs/2512.14423)      
 Zhuo Chen<sup>\*</sup>, **Fanyue Wei<sup>\*</sup>**, Runze Xu, Jingjing Li, Lixin Duan, Angela Yao, Wen Li     
